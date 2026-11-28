@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-11-28T05:50:46.406Z",
+    "weblate": "2026-11-28T14:53:38.297Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-11-28T05:49:53.794Z",
-    "kuaishou": "2026-11-28T05:49:55.203Z",
-    "github": "2026-11-28T05:50:11.837Z",
-    "gitee": "2026-11-28T05:50:41.548Z",
-    "archive": "2026-11-28T05:50:43.144Z",
-    "retroachievements": "2026-11-28T05:50:55.186Z",
-    "hexo": "2026-11-28T05:50:52.837Z",
-    "steam": "2026-11-28T05:50:56.335Z",
-    "bilibili": "2026-11-28T05:49:52.335Z",
-    "codemao": "2026-11-28T05:50:44.524Z"
+    "ottohub": "2026-11-28T14:52:49.143Z",
+    "kuaishou": "2026-11-28T14:52:50.347Z",
+    "github": "2026-11-28T14:53:04.721Z",
+    "gitee": "2026-11-28T14:53:33.087Z",
+    "archive": "2026-11-28T14:53:34.767Z",
+    "retroachievements": "2026-11-28T14:53:47.683Z",
+    "hexo": "2026-11-28T14:53:44.326Z",
+    "steam": "2026-11-28T14:53:48.770Z",
+    "bilibili": "2026-11-28T14:52:47.320Z",
+    "codemao": "2026-11-28T14:53:35.862Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-11-28T05:50:52.838Z",
-      "since": "2026-11-27T23:09:02.204Z",
+      "checkedAt": "2026-11-28T14:53:44.327Z",
+      "since": "2026-11-28T05:50:55.186Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -97,10 +97,10 @@
       "actions": 771
     },
     "steam": {
-      "checkedAt": "2026-11-28T05:50:55.187Z",
-      "since": "2026-11-27T23:09:03.428Z",
-      "note": "窗口内没有新动作：这些游戏的 14 个已解锁成就都在上次抓取之前",
-      "totalCount": 3,
+      "checkedAt": "2026-11-28T14:53:47.683Z",
+      "since": "2026-11-28T05:50:56.335Z",
+      "note": "",
+      "totalCount": 4,
       "games": [
         {
           "appid": "362890",
@@ -122,9 +122,16 @@
           "minutes2weeks": 6,
           "minutesTotal": 53,
           "lastPlayed": "2026-11-21T16:17:51.000Z"
+        },
+        {
+          "appid": "220",
+          "name": "Half-Life 2",
+          "minutes2weeks": 6,
+          "minutesTotal": 1790,
+          "lastPlayed": "2026-11-28T11:42:47.000Z"
         }
       ],
-      "playItems": 0,
+      "playItems": 1,
       "achievementItems": 0,
       "achievements": [
         {
@@ -159,6 +166,15 @@
           "name": "Black Mesa",
           "total": 50,
           "unlocked": 2,
+          "inWindow": 0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "appid": "220",
+          "name": "Half-Life 2",
+          "total": 69,
+          "unlocked": 28,
           "inWindow": 0,
           "ok": true,
           "error": null
