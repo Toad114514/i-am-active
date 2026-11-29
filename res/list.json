@@ -1,5 +1,49 @@
 [
   {
+    "id": "github:repo:Toad114514/plugin.video.bilikodiRe:2026-11-29T14:46:40Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/plugin.video.bilikodiRe · 3 次提交",
+    "summary": "11-29 22:46–23:04，最近一条「再见 adaptive (好像官方仓库删掉他了eee)」",
+    "url": "https://github.com/Toad114514/plugin.video.bilikodiRe",
+    "image": null,
+    "timestamp": "2026-11-29T15:04:26Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/plugin.video.bilikodiRe",
+      "count": 3,
+      "changes": [
+        {
+          "text": "再见 adaptive (好像官方仓库删掉他了eee)",
+          "action": "提交",
+          "component": "3a09ccb",
+          "url": "https://github.com/Toad114514/plugin.video.bilikodiRe/commit/3a09ccb986c386d3ec240a2aadde6fbe68e7a575",
+          "time": "2026-11-29T15:04:26Z"
+        },
+        {
+          "text": "ignore",
+          "action": "提交",
+          "component": "fda9c6d",
+          "url": "https://github.com/Toad114514/plugin.video.bilikodiRe/commit/fda9c6d141bfac7e395e3dca6b904b12027c3585",
+          "time": "2026-11-29T15:00:53Z"
+        },
+        {
+          "text": "更新 README.md",
+          "action": "提交",
+          "component": "5151599",
+          "url": "https://github.com/Toad114514/plugin.video.bilikodiRe/commit/51515998e06ae35fb621789aa5355d973bfcb2a1",
+          "time": "2026-11-29T14:46:40Z"
+        }
+      ],
+      "windowStart": "2026-11-29T14:46:40Z",
+      "windowEnd": "2026-11-29T15:04:26Z",
+      "actions": {
+        "提交": 3
+      }
+    }
+  },
+  {
     "id": "steam:play:220:1795866167",
     "platform": "steam",
     "type": "游玩记录",
