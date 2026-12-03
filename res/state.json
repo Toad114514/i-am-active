@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-02T12:10:07.091Z",
+    "weblate": "2026-12-03T15:31:36.292Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-02T12:09:00.400Z",
-    "kuaishou": "2026-12-02T12:09:12.045Z",
-    "github": "2026-12-02T12:09:34.203Z",
-    "gitee": "2026-12-02T12:10:00.753Z",
-    "archive": "2026-12-02T12:10:03.063Z",
-    "retroachievements": "2026-12-02T12:10:13.106Z",
-    "hexo": "2026-12-02T12:10:12.394Z",
-    "steam": "2026-12-02T12:10:14.252Z",
-    "bilibili": "2026-12-02T12:08:58.645Z",
-    "codemao": "2026-12-02T12:10:04.329Z"
+    "ottohub": "2026-12-03T15:30:13.752Z",
+    "kuaishou": "2026-12-03T15:30:35.156Z",
+    "github": "2026-12-03T15:31:04.444Z",
+    "gitee": "2026-12-03T15:31:29.695Z",
+    "archive": "2026-12-03T15:31:32.870Z",
+    "retroachievements": "2026-12-03T15:31:42.048Z",
+    "hexo": "2026-12-03T15:31:41.283Z",
+    "steam": "2026-12-03T15:31:45.691Z",
+    "bilibili": "2026-12-03T15:30:11.657Z",
+    "codemao": "2026-12-03T15:31:34.348Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-02T12:10:12.395Z",
-      "since": "2026-12-01T13:35:00.639Z",
+      "checkedAt": "2026-12-03T15:31:41.284Z",
+      "since": "2026-12-02T12:10:13.106Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -97,10 +97,10 @@
       "actions": 774
     },
     "steam": {
-      "checkedAt": "2026-12-02T12:10:13.106Z",
-      "since": "2026-12-01T13:35:03.113Z",
+      "checkedAt": "2026-12-03T15:31:42.049Z",
+      "since": "2026-12-02T12:10:14.252Z",
       "note": "窗口内没有新动作：这些游戏的 42 个已解锁成就都在上次抓取之前",
-      "totalCount": 4,
+      "totalCount": 5,
       "games": [
         {
           "appid": "362890",
@@ -115,6 +115,13 @@
           "minutes2weeks": 11,
           "minutesTotal": 369,
           "lastPlayed": "2026-11-23T15:32:03.000Z"
+        },
+        {
+          "appid": "1572920",
+          "name": "SuperTux",
+          "minutes2weeks": 6,
+          "minutesTotal": 6,
+          "lastPlayed": null
         },
         {
           "appid": "431960",
@@ -169,6 +176,15 @@
           "inWindow": 0,
           "ok": true,
           "error": null
+        },
+        {
+          "appid": "1572920",
+          "name": "SuperTux",
+          "total": 0,
+          "unlocked": 0,
+          "inWindow": 0,
+          "ok": false,
+          "error": "l=schinese → HTTP 400（这款游戏没有成就体系（Steam 回 Requested app has no stats））；无 l → HTTP 400（这款游戏没有成就体系（Steam 回 Requested app has no stats））"
         },
         {
           "appid": "220",
