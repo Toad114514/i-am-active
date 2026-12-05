@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-05T08:42:11.474Z",
+    "weblate": "2026-12-05T17:41:00.384Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-05T08:41:26.686Z",
-    "kuaishou": "2026-12-05T08:41:29.043Z",
-    "github": "2026-12-05T08:41:44.196Z",
-    "gitee": "2026-12-05T08:42:07.022Z",
-    "archive": "2026-12-05T08:42:08.051Z",
-    "retroachievements": "2026-12-05T08:42:20.380Z",
-    "hexo": "2026-12-05T08:42:18.687Z",
-    "steam": "2026-12-05T08:42:22.720Z",
-    "bilibili": "2026-12-05T08:41:23.421Z",
-    "codemao": "2026-12-05T08:42:09.305Z"
+    "ottohub": "2026-12-05T17:39:49.663Z",
+    "kuaishou": "2026-12-05T17:40:11.105Z",
+    "github": "2026-12-05T17:40:27.348Z",
+    "gitee": "2026-12-05T17:40:55.551Z",
+    "archive": "2026-12-05T17:40:57.272Z",
+    "retroachievements": "2026-12-05T17:41:07.446Z",
+    "hexo": "2026-12-05T17:41:06.811Z",
+    "steam": "2026-12-05T17:41:10.859Z",
+    "bilibili": "2026-12-05T17:39:47.669Z",
+    "codemao": "2026-12-05T17:40:58.598Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-05T08:42:18.687Z",
-      "since": "2026-12-05T00:28:48.563Z",
+      "checkedAt": "2026-12-05T17:41:06.812Z",
+      "since": "2026-12-05T08:42:20.380Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -97,10 +97,10 @@
       "actions": 773
     },
     "steam": {
-      "checkedAt": "2026-12-05T08:42:20.380Z",
-      "since": "2026-12-05T00:28:52.147Z",
+      "checkedAt": "2026-12-05T17:41:07.447Z",
+      "since": "2026-12-05T08:42:22.720Z",
       "note": "窗口内没有新动作：这些游戏的 42 个已解锁成就都在上次抓取之前",
-      "totalCount": 5,
+      "totalCount": 4,
       "games": [
         {
           "appid": "362890",
@@ -122,13 +122,6 @@
           "minutes2weeks": 6,
           "minutesTotal": 6,
           "lastPlayed": null
-        },
-        {
-          "appid": "431960",
-          "name": "Wallpaper Engine",
-          "minutes2weeks": 6,
-          "minutesTotal": 53,
-          "lastPlayed": "2026-11-21T16:17:51.000Z"
         },
         {
           "appid": "220",
