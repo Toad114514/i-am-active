@@ -1,5 +1,332 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-06T16:49:22Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 3 次提交",
+    "summary": "12-07 00:49–01:24，最近一条「docs: 补无意义文档」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-06T17:24:06Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 3,
+      "changes": [
+        {
+          "text": "docs: 补无意义文档",
+          "action": "提交",
+          "component": "2e4f383",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/2e4f38384cc842eba0b9fdbbad576e93a9b65db0",
+          "time": "2026-12-06T17:24:06Z"
+        },
+        {
+          "text": "intergrate2 打补丁方案",
+          "action": "提交",
+          "component": "b0ddb89",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/b0ddb89e3db40399c824aab377d4079e44936174",
+          "time": "2026-12-06T17:23:10Z"
+        },
+        {
+          "text": "intergrate1: Packaged platform/ CI Fix",
+          "action": "提交",
+          "component": "d41a4d4",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/d41a4d4ddef919edd419d5670affb9a065c0153d",
+          "time": "2026-12-06T16:49:22Z"
+        }
+      ],
+      "windowStart": "2026-12-06T16:49:22Z",
+      "windowEnd": "2026-12-06T17:24:06Z",
+      "actions": {
+        "提交": 3
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-07T05:14:03Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 1 次提交",
+    "summary": "12-07 13:14，最近一条「docs 二补文档」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-07T05:14:03Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 1,
+      "changes": [
+        {
+          "text": "docs 二补文档",
+          "action": "提交",
+          "component": "d088df6",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/d088df646b6dfebfc11c0038572657a39de8da2c",
+          "time": "2026-12-07T05:14:03Z"
+        }
+      ],
+      "windowStart": "2026-12-07T05:14:03Z",
+      "windowEnd": "2026-12-07T05:14:03Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-07T16:59:51Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 2 次提交",
+    "summary": "12-08 00:59–01:49，最近一条「fix intergraye 3 src/ 漏了路径导致ld爆炸」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-07T17:49:20Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 2,
+      "changes": [
+        {
+          "text": "fix intergraye 3 src/ 漏了路径导致ld爆炸",
+          "action": "提交",
+          "component": "7b361b9",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/7b361b928007ceccfb284dddd1969c366f7ef8a1",
+          "time": "2026-12-07T17:49:20Z"
+        },
+        {
+          "text": "intergrate 3 src/ 归类源码",
+          "action": "提交",
+          "component": "5cfda98",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/5cfda988f067e608327983e7c8fe2b2692dd0b56",
+          "time": "2026-12-07T16:59:51Z"
+        }
+      ],
+      "windowStart": "2026-12-07T16:59:51Z",
+      "windowEnd": "2026-12-07T17:49:20Z",
+      "actions": {
+        "提交": 2
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/Toad114514:2026-12-10T17:42:48Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/Toad114514 · 1 次提交",
+    "summary": "12-11 01:42，最近一条「Update README.md」",
+    "url": "https://github.com/Toad114514/Toad114514",
+    "image": null,
+    "timestamp": "2026-12-10T17:42:48Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/Toad114514",
+      "count": 1,
+      "changes": [
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "6a72fb5",
+          "url": "https://github.com/Toad114514/Toad114514/commit/6a72fb5ffcef855329f98277a786b7ab1011478a",
+          "time": "2026-12-10T17:42:48Z"
+        }
+      ],
+      "windowStart": "2026-12-10T17:42:48Z",
+      "windowEnd": "2026-12-10T17:42:48Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/dx64cn-docs:2026-12-10T18:10:05Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/dx64cn-docs · 4 次提交",
+    "summary": "12-11 02:10–03:36，最近一条「sm64iquedx docs」",
+    "url": "https://github.com/Toad114514/dx64cn-docs",
+    "image": null,
+    "timestamp": "2026-12-10T19:36:40Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/dx64cn-docs",
+      "count": 4,
+      "changes": [
+        {
+          "text": "sm64iquedx docs",
+          "action": "提交",
+          "component": "d126a7b",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/d126a7b85fb356401f9f62d506c4cf9448edbd96",
+          "time": "2026-12-10T19:36:40Z"
+        },
+        {
+          "text": "format 1",
+          "action": "提交",
+          "component": "94f0b8e",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/94f0b8e00fd1668ca0eea995a1ac4d7024db24c1",
+          "time": "2026-12-10T18:22:32Z"
+        },
+        {
+          "text": "fix yeat",
+          "action": "提交",
+          "component": "888f00d",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/888f00d4afc0b19ed581f2612d34cf7af51d9d57",
+          "time": "2026-12-10T18:15:10Z"
+        },
+        {
+          "text": "jajdjja",
+          "action": "提交",
+          "component": "86818b4",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/86818b4d662f5e7b7a54f7d8cdfbe0359d4609e0",
+          "time": "2026-12-10T18:10:05Z"
+        }
+      ],
+      "windowStart": "2026-12-10T18:10:05Z",
+      "windowEnd": "2026-12-10T19:36:40Z",
+      "actions": {
+        "提交": 4
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-10T14:14:44Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 16 次提交",
+    "summary": "12-10 22:14 → 12-11 03:58，最近一条「Update README.md」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-10T19:58:43Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 16,
+      "changes": [
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "7f4dd21",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/7f4dd214af1c421f80a65d69688e16506a8b72c6",
+          "time": "2026-12-10T19:58:43Z"
+        },
+        {
+          "text": "fix arch换镜像和拆分打包",
+          "action": "提交",
+          "component": "495fe2e",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/495fe2ecb439c6249535447f8f4f452a4e825d8e",
+          "time": "2026-12-10T19:19:01Z"
+        },
+        {
+          "text": "fix MacOS x86_64 codesign 假打包失败",
+          "action": "提交",
+          "component": "8900005",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/890000507778982214445f69e496a714614526a4",
+          "time": "2026-12-10T19:06:11Z"
+        },
+        {
+          "text": "fix MacOS -change 改不动 LC_ID_DYLIB",
+          "action": "提交",
+          "component": "ace2841",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/ace28416fcaeb175cb3876a9015c1955e4a53f4a",
+          "time": "2026-12-10T18:26:04Z"
+        },
+        {
+          "text": "fix MacOS  fix_dylibs.sh 第 275 行被 bash 3.2 截断",
+          "action": "提交",
+          "component": "fdb3689",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/fdb3689d8d679953a2e53ee97b96d08a2c7c5b25",
+          "time": "2026-12-10T17:54:39Z"
+        },
+        {
+          "text": "chore MacOS zip打包的现在是 .app",
+          "action": "提交",
+          "component": "b961ce2",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/b961ce24b4eb0906d2f366f660c76a27df168bf3",
+          "time": "2026-12-10T17:37:14Z"
+        },
+        {
+          "text": "fix MacOS 泄漏判断无意义返回 exit 0",
+          "action": "提交",
+          "component": "e3b0dfc",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/e3b0dfcf5954e4bef4faeacb93e4f680c34c56b1",
+          "time": "2026-12-10T17:30:59Z"
+        },
+        {
+          "text": "对着 Github 的编辑器优化并更新了 readme 然后这个看着终于不怎么像是deepseek大肥鱼生成的了哈哈哈哈（",
+          "action": "提交",
+          "component": "f6b983d",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/f6b983d44c85f38964acfa395696091e9fd65a11",
+          "time": "2026-12-10T17:08:39Z"
+        },
+        {
+          "text": "添加回了打包支持",
+          "action": "提交",
+          "component": "5cdb4c7",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/5cdb4c79d1c4bbd8c4263621fa74da4e6145af61",
+          "time": "2026-12-10T16:45:27Z"
+        },
+        {
+          "text": "fix MacOS 编译成品会连接到 brew 自带的",
+          "action": "提交",
+          "component": "905afa5",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/905afa5eb309e750afe4fce05f81aaec5af3f062",
+          "time": "2026-12-10T16:26:31Z"
+        },
+        {
+          "text": "重构 install.sh",
+          "action": "提交",
+          "component": "e870a80",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/e870a803d1faa75787a7aece04751f7a80489ae7",
+          "time": "2026-12-10T15:37:10Z"
+        },
+        {
+          "text": "微改译文",
+          "action": "提交",
+          "component": "b0e3751",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/b0e37510b8259ced61c6a0796e49f2770fd84cc7",
+          "time": "2026-12-10T15:10:57Z"
+        },
+        {
+          "text": "docs 3",
+          "action": "提交",
+          "component": "87a2077",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/87a207758a730019d136e72d97aa417b210053e1",
+          "time": "2026-12-10T14:59:52Z"
+        },
+        {
+          "text": "文档更新 2",
+          "action": "提交",
+          "component": "d587f69",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/d587f695a5392c7388c3ceded37ded25fc723cac",
+          "time": "2026-12-10T14:59:06Z"
+        },
+        {
+          "text": "shield",
+          "action": "提交",
+          "component": "4ad2bb8",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/4ad2bb8314e662eddfabc4bb22d36d06ed3ebc09",
+          "time": "2026-12-10T14:43:16Z"
+        },
+        {
+          "text": "Merge #6 Shangshangruo666:main + My Improve (integrate/pr-6)",
+          "action": "提交",
+          "component": "835ecc6",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/835ecc62cb6f6ec1c581b2162eb8544a5aaf46be",
+          "time": "2026-12-10T14:14:44Z"
+        }
+      ],
+      "windowStart": "2026-12-10T14:14:44Z",
+      "windowEnd": "2026-12-10T19:58:43Z",
+      "actions": {
+        "提交": 16
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/plugin.video.bilikodiRe:2026-11-29T14:46:40Z",
     "platform": "github",
     "type": "仓库活动",
@@ -14111,17 +14438,31 @@
     "id": "github:repo:Toad114514/dx64cn-docs:2026-08-02T01:03:47Z",
     "platform": "github",
     "type": "仓库活动",
-    "title": "Toad114514/dx64cn-docs · 1 次提交",
-    "summary": "08-02 09:03，最近一条「updatde」",
+    "title": "Toad114514/dx64cn-docs · 3 次提交",
+    "summary": "08-02 09:03–10:14，最近一条「zjkskskx4」",
     "url": "https://github.com/Toad114514/dx64cn-docs",
     "image": null,
-    "timestamp": "2026-08-02T01:03:47Z",
+    "timestamp": "2026-08-02T02:14:06Z",
     "meta": {
       "merge": true,
       "kind": "repo-digest",
       "repo": "Toad114514/dx64cn-docs",
-      "count": 1,
+      "count": 3,
       "changes": [
+        {
+          "text": "zjkskskx4",
+          "action": "提交",
+          "component": "72fbb93",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/72fbb93d8fcfae39670b434319cc102b495ffc05",
+          "time": "2026-08-02T02:14:06Z"
+        },
+        {
+          "text": "abcd",
+          "action": "提交",
+          "component": "7381e04",
+          "url": "https://github.com/Toad114514/dx64cn-docs/commit/7381e0427adc359a84259503a505af2dd46c4220",
+          "time": "2026-08-02T01:46:40Z"
+        },
         {
           "text": "updatde",
           "action": "提交",
@@ -14131,9 +14472,9 @@
         }
       ],
       "windowStart": "2026-08-02T01:03:47Z",
-      "windowEnd": "2026-08-02T01:03:47Z",
+      "windowEnd": "2026-08-02T02:14:06Z",
       "actions": {
-        "提交": 1
+        "提交": 3
       }
     }
   },
