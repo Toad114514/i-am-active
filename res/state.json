@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-11T11:20:11.302Z",
+    "weblate": "2026-12-12T04:57:39.320Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-11T11:19:15.515Z",
-    "kuaishou": "2026-12-11T11:19:17.859Z",
-    "github": "2026-12-11T11:19:36.842Z",
-    "gitee": "2026-12-11T11:20:06.046Z",
-    "archive": "2026-12-11T11:20:07.464Z",
-    "retroachievements": "2026-12-11T11:20:17.698Z",
-    "hexo": "2026-12-11T11:20:16.973Z",
-    "steam": "2026-12-11T11:20:20.471Z",
-    "bilibili": "2026-12-11T11:19:12.255Z",
-    "codemao": "2026-12-11T11:20:08.702Z"
+    "ottohub": "2026-12-12T04:56:28.451Z",
+    "kuaishou": "2026-12-12T04:56:50.135Z",
+    "github": "2026-12-12T04:57:05.865Z",
+    "gitee": "2026-12-12T04:57:34.761Z",
+    "archive": "2026-12-12T04:57:35.993Z",
+    "retroachievements": "2026-12-12T04:57:45.458Z",
+    "hexo": "2026-12-12T04:57:44.653Z",
+    "steam": "2026-12-12T04:57:49.079Z",
+    "bilibili": "2026-12-12T04:56:24.205Z",
+    "codemao": "2026-12-12T04:57:37.192Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-11T11:20:16.973Z",
-      "since": "2026-12-10T21:46:16.767Z",
+      "checkedAt": "2026-12-12T04:57:44.653Z",
+      "since": "2026-12-11T11:20:17.698Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -89,16 +89,16 @@
     "github": {
       "lookbackDays": 0,
       "repos": 31,
-      "commits": 776,
+      "commits": 777,
       "events": 2,
       "truncated": 0,
       "skipped": 1,
-      "digests": 201,
-      "actions": 800
+      "digests": 202,
+      "actions": 801
     },
     "steam": {
-      "checkedAt": "2026-12-11T11:20:17.699Z",
-      "since": "2026-12-10T21:46:20.569Z",
+      "checkedAt": "2026-12-12T04:57:45.459Z",
+      "since": "2026-12-11T11:20:20.471Z",
       "note": "窗口内没有新动作：这些游戏的 40 个已解锁成就都在上次抓取之前",
       "totalCount": 2,
       "games": [
