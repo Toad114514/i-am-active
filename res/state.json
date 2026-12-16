@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-16T17:45:04.571Z",
+    "weblate": "2026-12-16T23:42:36.747Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-16T17:44:11.426Z",
-    "kuaishou": "2026-12-16T17:44:13.843Z",
-    "github": "2026-12-16T17:44:33.458Z",
-    "gitee": "2026-12-16T17:44:59.012Z",
-    "archive": "2026-12-16T17:45:00.448Z",
-    "retroachievements": "2026-12-16T17:45:12.009Z",
-    "hexo": "2026-12-16T17:45:10.615Z",
-    "steam": "2026-12-16T17:45:15.079Z",
-    "bilibili": "2026-12-16T17:44:09.487Z",
-    "codemao": "2026-12-16T17:45:02.081Z"
+    "ottohub": "2026-12-16T23:41:43.872Z",
+    "kuaishou": "2026-12-16T23:41:46.102Z",
+    "github": "2026-12-16T23:42:04.102Z",
+    "gitee": "2026-12-16T23:42:30.925Z",
+    "archive": "2026-12-16T23:42:33.263Z",
+    "retroachievements": "2026-12-16T23:42:44.205Z",
+    "hexo": "2026-12-16T23:42:42.703Z",
+    "steam": "2026-12-16T23:42:45.889Z",
+    "bilibili": "2026-12-16T23:41:43.051Z",
+    "codemao": "2026-12-16T23:42:34.492Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-16T17:45:10.616Z",
-      "since": "2026-12-16T06:17:41.555Z",
+      "checkedAt": "2026-12-16T23:42:42.704Z",
+      "since": "2026-12-16T17:45:12.009Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -97,20 +97,34 @@
       "actions": 799
     },
     "steam": {
-      "checkedAt": "2026-12-16T17:45:12.010Z",
-      "since": "2026-12-16T06:17:44.823Z",
-      "note": "窗口内没有新动作：这些游戏的 12 个已解锁成就都在上次抓取之前",
-      "totalCount": 1,
+      "checkedAt": "2026-12-16T23:42:44.206Z",
+      "since": "2026-12-16T17:45:15.079Z",
+      "note": "",
+      "totalCount": 3,
       "games": [
         {
-          "appid": "1572920",
-          "name": "SuperTux",
-          "minutes2weeks": 6,
-          "minutesTotal": 6,
-          "lastPlayed": null
+          "appid": "365450",
+          "name": "Hacknet",
+          "minutes2weeks": 5,
+          "minutesTotal": 302,
+          "lastPlayed": "2026-12-16T20:03:47.000Z"
+        },
+        {
+          "appid": "220",
+          "name": "Half-Life 2",
+          "minutes2weeks": 5,
+          "minutesTotal": 1795,
+          "lastPlayed": "2026-12-16T20:09:47.000Z"
+        },
+        {
+          "appid": "4000",
+          "name": "Garry's Mod",
+          "minutes2weeks": 1,
+          "minutesTotal": 370,
+          "lastPlayed": "2026-12-16T20:04:07.000Z"
         }
       ],
-      "playItems": 0,
+      "playItems": 3,
       "achievementItems": 0,
       "achievements": [
         {
@@ -141,13 +155,22 @@
           "error": null
         },
         {
-          "appid": "1572920",
-          "name": "SuperTux",
-          "total": 0,
-          "unlocked": 0,
+          "appid": "365450",
+          "name": "Hacknet",
+          "total": 11,
+          "unlocked": 5,
           "inWindow": 0,
-          "ok": false,
-          "error": "l=schinese → HTTP 400（这款游戏没有成就体系（Steam 回 Requested app has no stats））；无 l → HTTP 400（这款游戏没有成就体系（Steam 回 Requested app has no stats））"
+          "ok": true,
+          "error": null
+        },
+        {
+          "appid": "220",
+          "name": "Half-Life 2",
+          "total": 69,
+          "unlocked": 28,
+          "inWindow": 0,
+          "ok": true,
+          "error": null
         }
       ]
     },

@@ -1,5 +1,56 @@
 [
   {
+    "id": "steam:play:220:1797451787",
+    "platform": "steam",
+    "type": "游玩记录",
+    "title": "严肃游玩 Half-Life 2",
+    "summary": "从 2026/12/17 04:09:47 开始玩，两周内玩了 5 分钟，游玩时长 29 小时 55 分钟",
+    "url": "https://steamcommunity.com/app/220",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/header.jpg",
+    "timestamp": "2026-12-16T20:09:47.000Z",
+    "meta": {
+      "appid": "220",
+      "gameName": "Half-Life 2",
+      "minutes2weeks": 5,
+      "minutesTotal": 1795,
+      "backdrop": "https://cdn.cloudflare.steamstatic.com/steam/apps/220/header.jpg"
+    }
+  },
+  {
+    "id": "steam:play:4000:1797451447",
+    "platform": "steam",
+    "type": "游玩记录",
+    "title": "严肃游玩 Garry's Mod",
+    "summary": "从 2026/12/17 04:04:07 开始玩，两周内玩了 1 分钟，游玩时长 6 小时 10 分钟",
+    "url": "https://steamcommunity.com/app/4000",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/header.jpg",
+    "timestamp": "2026-12-16T20:04:07.000Z",
+    "meta": {
+      "appid": "4000",
+      "gameName": "Garry's Mod",
+      "minutes2weeks": 1,
+      "minutesTotal": 370,
+      "backdrop": "https://cdn.cloudflare.steamstatic.com/steam/apps/4000/header.jpg"
+    }
+  },
+  {
+    "id": "steam:play:365450:1797451427",
+    "platform": "steam",
+    "type": "游玩记录",
+    "title": "严肃游玩 Hacknet",
+    "summary": "从 2026/12/17 04:03:47 开始玩，两周内玩了 5 分钟，游玩时长 5 小时 2 分钟",
+    "url": "https://steamcommunity.com/app/365450",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/365450/header.jpg",
+    "timestamp": "2026-12-16T20:03:47.000Z",
+    "meta": {
+      "appid": "365450",
+      "gameName": "Hacknet",
+      "minutes2weeks": 5,
+      "minutesTotal": 302,
+      "backdrop": "https://cdn.cloudflare.steamstatic.com/steam/apps/365450/header.jpg"
+    }
+  },
+  {
     "id": "retroachievements:play:31306:2026-12-15 20:56:12",
     "platform": "retroachievements",
     "type": "游玩记录",
