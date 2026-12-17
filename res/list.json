@@ -1,5 +1,35 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-17T20:25:05Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 1 次提交",
+    "summary": "12-18 04:25，最近一条「feat: 高清中文字体支持」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-17T20:25:05Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 1,
+      "changes": [
+        {
+          "text": "feat: 高清中文字体支持",
+          "action": "提交",
+          "component": "dd8f3f8",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/dd8f3f83c4b16771e086435af0a220cca16a94db",
+          "time": "2026-12-17T20:25:05Z"
+        }
+      ],
+      "windowStart": "2026-12-17T20:25:05Z",
+      "windowEnd": "2026-12-17T20:25:05Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
     "id": "steam:play:220:1797451787",
     "platform": "steam",
     "type": "游玩记录",
