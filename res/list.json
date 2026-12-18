@@ -1,5 +1,301 @@
 [
   {
+    "id": "github:repo:Toad114514/customPhysMaker:2026-12-13T16:08:59Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/customPhysMaker · 13 次提交",
+    "summary": "12-14 00:08–03:38，最近一条「half_const: 加强示例设定 TendonAlice」",
+    "url": "https://github.com/Toad114514/customPhysMaker",
+    "image": null,
+    "timestamp": "2026-12-13T19:38:38Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/customPhysMaker",
+      "count": 13,
+      "changes": [
+        {
+          "text": "half_const: 加强示例设定 TendonAlice",
+          "action": "提交",
+          "component": "c72241e",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/c72241e65e296690c8a75b317134956a6336a93b",
+          "time": "2026-12-13T19:38:38Z"
+        },
+        {
+          "text": "feat: 可移植性 lib",
+          "action": "提交",
+          "component": "406be44",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/406be441e7cb58ed32ef612c9e243516e71a39f1",
+          "time": "2026-12-13T19:36:54Z"
+        },
+        {
+          "text": "const_add: 新增 missingno/commmandblock/backrooms",
+          "action": "提交",
+          "component": "e6814e1",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/e6814e15c0ecfa14433f3117529d681cb91aaae7",
+          "time": "2026-12-13T18:59:26Z"
+        },
+        {
+          "text": "const_add: 新增 akarin 固定式",
+          "action": "提交",
+          "component": "00601a1",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/00601a1eab76dea773bfb12a031215e80cf64424",
+          "time": "2026-12-13T18:53:36Z"
+        },
+        {
+          "text": "fix bug",
+          "action": "提交",
+          "component": "67a3ef4",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/67a3ef42d46688853c1adf33c9fb100a2917c433",
+          "time": "2026-12-13T18:33:55Z"
+        },
+        {
+          "text": "固定式对照",
+          "action": "提交",
+          "component": "b89909b",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/b89909bf0c9e61a4844e0223c4bb234122328ada",
+          "time": "2026-12-13T18:16:17Z"
+        },
+        {
+          "text": "chore",
+          "action": "提交",
+          "component": "9137e3d",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/9137e3db19d89d2bdf5ea734ae7fdee86df34222",
+          "time": "2026-12-13T18:16:03Z"
+        },
+        {
+          "text": "feat: 固定的方程式返回",
+          "action": "提交",
+          "component": "d580b68",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/d580b680bd7281ebefca7f385b7b6e5ccafea142",
+          "time": "2026-12-13T17:36:11Z"
+        },
+        {
+          "text": "docs 新增零产物示例",
+          "action": "提交",
+          "component": "aea7429",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/aea742946ea04967bec9d863c76c04db4b9b72b0",
+          "time": "2026-12-13T16:47:24Z"
+        },
+        {
+          "text": "docs update",
+          "action": "提交",
+          "component": "9590668",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/959066807673479be8570fbe4ddf2faa03fd3979",
+          "time": "2026-12-13T16:37:39Z"
+        },
+        {
+          "text": "feat: 强制补齐 -F",
+          "action": "提交",
+          "component": "0a59a8a",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/0a59a8a4a31c4a6af6ed7d3909497e7106cf5faa",
+          "time": "2026-12-13T16:26:34Z"
+        },
+        {
+          "text": "gitignore",
+          "action": "提交",
+          "component": "3aead43",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/3aead432b9b393d0c17632a22b0414143e62b45d",
+          "time": "2026-12-13T16:09:23Z"
+        },
+        {
+          "text": "init",
+          "action": "提交",
+          "component": "9b0495e",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/9b0495ee4ac6aedddfea10b6fe29183bfa3b8037",
+          "time": "2026-12-13T16:08:59Z"
+        }
+      ],
+      "windowStart": "2026-12-13T16:08:59Z",
+      "windowEnd": "2026-12-13T19:38:38Z",
+      "actions": {
+        "提交": 13
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/SM64-Reloaded:2026-12-18T16:24:05Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/SM64-Reloaded · 9 次提交",
+    "summary": "12-19 00:24–01:45，最近一条「sm64iquedx: --ique-tex param」",
+    "url": "https://github.com/Toad114514/SM64-Reloaded",
+    "image": null,
+    "timestamp": "2026-12-18T17:45:49Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/SM64-Reloaded",
+      "count": 9,
+      "changes": [
+        {
+          "text": "sm64iquedx: --ique-tex param",
+          "action": "提交",
+          "component": "7b22b6f",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/7b22b6fc9b7e6e989de10456176df1b11531f631",
+          "time": "2026-12-18T17:45:49Z"
+        },
+        {
+          "text": "update screenshots",
+          "action": "提交",
+          "component": "d34e47c",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/d34e47c9f6343534609c5c82d611dbc246600912",
+          "time": "2026-12-18T17:12:42Z"
+        },
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "829378b",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/829378bdc2b0240bc34365d8949f55e06e8d8e4a",
+          "time": "2026-12-18T17:06:19Z"
+        },
+        {
+          "text": "readme 一丢丢的中文部分",
+          "action": "提交",
+          "component": "51d0610",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/51d06100c084d1e90dc7d1320e3daf672dae3860",
+          "time": "2026-12-18T17:04:08Z"
+        },
+        {
+          "text": "docs readme",
+          "action": "提交",
+          "component": "93ded37",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/93ded37fb3ac193b331f273b68456d94d803621c",
+          "time": "2026-12-18T16:54:22Z"
+        },
+        {
+          "text": "sm64iquedx: port script",
+          "action": "提交",
+          "component": "ac59adc",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/ac59adcb6d2bdae7150c6e6b33879a6404065dbf",
+          "time": "2026-12-18T16:54:06Z"
+        },
+        {
+          "text": "docs readme",
+          "action": "提交",
+          "component": "4f925e5",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/4f925e5e61b7f864182ee54cd69090ed1801ebd8",
+          "time": "2026-12-18T16:48:24Z"
+        },
+        {
+          "text": "sm64iquedx: HUD Generate support",
+          "action": "提交",
+          "component": "08fba1e",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/08fba1e24132dd260dd469e8597e01d4d2ae4b86",
+          "time": "2026-12-18T16:40:13Z"
+        },
+        {
+          "text": "iQue: Letter font generate",
+          "action": "提交",
+          "component": "089d9aa",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/089d9aa54bf02c6cce655c864f22d014cb323226",
+          "time": "2026-12-18T16:24:05Z"
+        }
+      ],
+      "windowStart": "2026-12-18T16:24:05Z",
+      "windowEnd": "2026-12-18T17:45:49Z",
+      "actions": {
+        "提交": 9
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-18T18:04:03Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 3 次提交",
+    "summary": "12-19 02:04–02:12，最近一条「译文调整 +dynos描述」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-18T18:12:35Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 3,
+      "changes": [
+        {
+          "text": "译文调整 +dynos描述",
+          "action": "提交",
+          "component": "03d486f",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/03d486fa7b559fd3954cb6b181b2be72c10054be",
+          "time": "2026-12-18T18:12:35Z"
+        },
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "1c8c2bd",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/1c8c2bd82e3610c4753708cba8d422a0f2205093",
+          "time": "2026-12-18T18:07:39Z"
+        },
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "717a9e0",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/717a9e03165926e41228755527bda8ff52a5c6f1",
+          "time": "2026-12-18T18:04:03Z"
+        }
+      ],
+      "windowStart": "2026-12-18T18:04:03Z",
+      "windowEnd": "2026-12-18T18:12:35Z",
+      "actions": {
+        "提交": 3
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/customPhysMaker:2026-12-18T19:02:18Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/customPhysMaker · 3 次提交、1 个新仓库",
+    "summary": "12-19 03:02–03:14，最近一条「Update README.md」",
+    "url": "https://github.com/Toad114514/customPhysMaker",
+    "image": null,
+    "timestamp": "2026-12-18T19:14:13Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/customPhysMaker",
+      "count": 4,
+      "changes": [
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "0c9b0cd",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/0c9b0cde9b3fba7dca4e6e6837743e6a8279e6c1",
+          "time": "2026-12-18T19:14:13Z"
+        },
+        {
+          "text": "customPhysMaker",
+          "action": "新建仓库",
+          "component": "C",
+          "url": "https://github.com/Toad114514/customPhysMaker",
+          "time": "2026-12-18T19:04:00Z"
+        },
+        {
+          "text": "docs readme",
+          "action": "提交",
+          "component": "b96a7ed",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/b96a7ed6b2a3a32fd585146b6acf803b879eb1f3",
+          "time": "2026-12-18T19:02:51Z"
+        },
+        {
+          "text": "screenshot",
+          "action": "提交",
+          "component": "b44f76d",
+          "url": "https://github.com/Toad114514/customPhysMaker/commit/b44f76dece2318eb85f6d63eb0510aa194183efc",
+          "time": "2026-12-18T19:02:18Z"
+        }
+      ],
+      "windowStart": "2026-12-18T19:02:18Z",
+      "windowEnd": "2026-12-18T19:14:13Z",
+      "actions": {
+        "提交": 3,
+        "新建仓库": 1
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/sm64iquedx:2026-12-17T20:25:05Z",
     "platform": "github",
     "type": "仓库活动",
