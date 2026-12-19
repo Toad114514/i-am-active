@@ -1,5 +1,254 @@
 [
   {
+    "id": "retroachievements:play:33035:2026-12-19 15:17:16",
+    "platform": "retroachievements",
+    "type": "游玩记录",
+    "title": "严肃游玩 ~Hack~ Box World",
+    "summary": "在 Nintendo 64 上严肃游玩了 ~Hack~ Box World ，1/118 完成",
+    "url": "https://retroachievements.org/game/33035",
+    "image": "https://media.retroachievements.org/Images/108813.png",
+    "timestamp": "2026-12-19T15:17:16Z",
+    "meta": {
+      "kind": "play-session",
+      "gameId": 33035,
+      "gameTitle": "~Hack~ Box World",
+      "consoleName": "Nintendo 64",
+      "achievementsUnlocked": 1,
+      "achievementsTotal": 118,
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/108814.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2"
+    }
+  },
+  {
+    "id": "retroachievements:503165:2026-12-19 15:13:51",
+    "platform": "retroachievements",
+    "type": "Hardcore",
+    "title": "The Inverted Box",
+    "summary": "我在《~Hack~ Box World》解锁了 Hardcore「The Inverted Box」，获得了 2 分的好成绩：Collect star 2 in A Box.",
+    "url": "https://retroachievements.org/achievement/503165",
+    "image": "https://media.retroachievements.org/Badge/570669.png",
+    "timestamp": "2026-12-19T15:13:51Z",
+    "meta": {
+      "achievementId": 503165,
+      "gameId": 33035,
+      "gameTitle": "~Hack~ Box World",
+      "consoleName": "Nintendo 64",
+      "points": 2,
+      "trueRatio": 7,
+      "hardcore": true,
+      "badgeUrl": "https://media.retroachievements.org/Badge/570669.png",
+      "gameIconUrl": "https://media.retroachievements.org/Images/108813.png",
+      "gameUrl": "https://retroachievements.org/game/33035",
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/108814.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2",
+      "badge": "https://media.retroachievements.org/Badge/570669.png"
+    }
+  },
+  {
+    "id": "retroachievements:play:18547:2026-12-19 11:25:37",
+    "platform": "retroachievements",
+    "type": "游玩记录",
+    "title": "严肃游玩 Zuma's Revenge",
+    "summary": "在 Nintendo DSi 上严肃游玩了 Zuma's Revenge ，3/31 完成",
+    "url": "https://retroachievements.org/game/18547",
+    "image": "https://media.retroachievements.org/Images/067135.png",
+    "timestamp": "2026-12-19T11:25:37Z",
+    "meta": {
+      "kind": "play-session",
+      "gameId": 18547,
+      "gameTitle": "Zuma's Revenge",
+      "consoleName": "Nintendo DSi",
+      "achievementsUnlocked": 3,
+      "achievementsTotal": 31,
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/067138.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2"
+    }
+  },
+  {
+    "id": "retroachievements:308568:2026-12-19 11:08:48",
+    "platform": "retroachievements",
+    "type": "Hardcore",
+    "title": "Five Times the Combos",
+    "summary": "我在《Zuma's Revenge》解锁了 Hardcore「Five Times the Combos」，获得了 5 分的好成绩：Get 5 combos in one game  Will unlock when 'Combo Hero' unlocks.",
+    "url": "https://retroachievements.org/achievement/308568",
+    "image": "https://media.retroachievements.org/Badge/341464.png",
+    "timestamp": "2026-12-19T11:08:48Z",
+    "meta": {
+      "achievementId": 308568,
+      "gameId": 18547,
+      "gameTitle": "Zuma's Revenge",
+      "consoleName": "Nintendo DSi",
+      "points": 5,
+      "trueRatio": 12,
+      "hardcore": true,
+      "badgeUrl": "https://media.retroachievements.org/Badge/341464.png",
+      "gameIconUrl": "https://media.retroachievements.org/Images/067135.png",
+      "gameUrl": "https://retroachievements.org/game/18547",
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/067138.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2",
+      "badge": "https://media.retroachievements.org/Badge/341464.png"
+    }
+  },
+  {
+    "id": "retroachievements:284497:2026-12-19 11:07:06",
+    "platform": "retroachievements",
+    "type": "Hardcore",
+    "title": "Frog Got His Tongue",
+    "summary": "我在《Zuma's Revenge》解锁了 Hardcore「Frog Got His Tongue」，获得了 5 分的好成绩：Complete levels 1 to 10 and defeat Kahtiki Khan.",
+    "url": "https://retroachievements.org/achievement/284497",
+    "image": "https://media.retroachievements.org/Badge/315363.png",
+    "timestamp": "2026-12-19T11:07:06Z",
+    "meta": {
+      "achievementId": 284497,
+      "gameId": 18547,
+      "gameTitle": "Zuma's Revenge",
+      "consoleName": "Nintendo DSi",
+      "points": 5,
+      "trueRatio": 10,
+      "hardcore": true,
+      "badgeUrl": "https://media.retroachievements.org/Badge/315363.png",
+      "gameIconUrl": "https://media.retroachievements.org/Images/067135.png",
+      "gameUrl": "https://retroachievements.org/game/18547",
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/067138.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2",
+      "badge": "https://media.retroachievements.org/Badge/315363.png"
+    }
+  },
+  {
+    "id": "retroachievements:283905:2026-12-19 10:46:10",
+    "platform": "retroachievements",
+    "type": "Hardcore",
+    "title": "Speedy Frog",
+    "summary": "我在《Zuma's Revenge》解锁了 Hardcore「Speedy Frog」，获得了 2 分的好成绩：Ace a level.",
+    "url": "https://retroachievements.org/achievement/283905",
+    "image": "https://media.retroachievements.org/Badge/315218.png",
+    "timestamp": "2026-12-19T10:46:10Z",
+    "meta": {
+      "achievementId": 283905,
+      "gameId": 18547,
+      "gameTitle": "Zuma's Revenge",
+      "consoleName": "Nintendo DSi",
+      "points": 2,
+      "trueRatio": 4,
+      "hardcore": true,
+      "badgeUrl": "https://media.retroachievements.org/Badge/315218.png",
+      "gameIconUrl": "https://media.retroachievements.org/Images/067135.png",
+      "gameUrl": "https://retroachievements.org/game/18547",
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/067138.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2",
+      "badge": "https://media.retroachievements.org/Badge/315218.png"
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-18T19:27:01Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 1 个 Issue",
+    "summary": "12-19 03:27，最近一条「[CI/CD] 有关移除/切换 MacOS x86_64 的打包流程」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-18T19:27:01Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 1,
+      "changes": [
+        {
+          "text": "[CI/CD] 有关移除/切换 MacOS x86_64 的打包流程",
+          "action": "新建 Issue",
+          "component": "#7",
+          "url": "https://github.com/Toad114514/sm64iquedx/issues/7",
+          "time": "2026-12-18T19:27:01Z"
+        }
+      ],
+      "windowStart": "2026-12-18T19:27:01Z",
+      "windowEnd": "2026-12-18T19:27:01Z",
+      "actions": {
+        "新建 Issue": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:DEDogBroXX/SM64CoopDX-Mod-CS_Astronaut_Toad:2026-12-19T13:41:53Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "DEDogBroXX/SM64CoopDX-Mod-CS_Astronaut_Toad · 1 个 Issue",
+    "summary": "12-19 21:41，最近一条「删除 Readme 的填空题」",
+    "url": "https://github.com/DEDogBroXX/SM64CoopDX-Mod-CS_Astronaut_Toad",
+    "image": null,
+    "timestamp": "2026-12-19T13:41:53Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "DEDogBroXX/SM64CoopDX-Mod-CS_Astronaut_Toad",
+      "count": 1,
+      "changes": [
+        {
+          "text": "删除 Readme 的填空题",
+          "action": "新建 Issue",
+          "component": "#1",
+          "url": "https://github.com/DEDogBroXX/SM64CoopDX-Mod-CS_Astronaut_Toad/issues/1",
+          "time": "2026-12-19T13:41:53Z"
+        }
+      ],
+      "windowStart": "2026-12-19T13:41:53Z",
+      "windowEnd": "2026-12-19T13:41:53Z",
+      "actions": {
+        "新建 Issue": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-19T13:55:21Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 2 次提交",
+    "summary": "12-19 21:55–22:03，最近一条「docs README update」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-19T14:03:36Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 2,
+      "changes": [
+        {
+          "text": "docs README update",
+          "action": "提交",
+          "component": "ab0ca6b",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/ab0ca6bca4708a17f6f44d6de42e1489d303180d",
+          "time": "2026-12-19T14:03:36Z"
+        },
+        {
+          "text": "fix: djui_hud_render_texture +DynOS 错位问题",
+          "action": "提交",
+          "component": "11c7bb7",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/11c7bb7f3b0820b49a8fb7efe5e88fcd870d37e2",
+          "time": "2026-12-19T13:55:21Z"
+        }
+      ],
+      "windowStart": "2026-12-19T13:55:21Z",
+      "windowEnd": "2026-12-19T14:03:36Z",
+      "actions": {
+        "提交": 2
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/SM64-Reloaded:2026-12-19T05:46:57Z",
     "platform": "github",
     "type": "仓库活动",
@@ -491,58 +740,6 @@
       "windowEnd": "2026-12-18T17:45:49Z",
       "actions": {
         "提交": 9
-      }
-    }
-  },
-  {
-    "id": "github:repo:Toad114514/sm64iquedx:2026-12-18T18:04:03Z",
-    "platform": "github",
-    "type": "仓库活动",
-    "title": "Toad114514/sm64iquedx · 3 次提交、1 个 Issue",
-    "summary": "12-19 02:04–03:27，最近一条「[CI/CD] 有关移除/切换 MacOS x86_64 的打包流程」",
-    "url": "https://github.com/Toad114514/sm64iquedx",
-    "image": null,
-    "timestamp": "2026-12-18T19:27:01Z",
-    "meta": {
-      "merge": true,
-      "kind": "repo-digest",
-      "repo": "Toad114514/sm64iquedx",
-      "count": 4,
-      "changes": [
-        {
-          "text": "[CI/CD] 有关移除/切换 MacOS x86_64 的打包流程",
-          "action": "新建 Issue",
-          "component": "#7",
-          "url": "https://github.com/Toad114514/sm64iquedx/issues/7",
-          "time": "2026-12-18T19:27:01Z"
-        },
-        {
-          "text": "译文调整 +dynos描述",
-          "action": "提交",
-          "component": "03d486f",
-          "url": "https://github.com/Toad114514/sm64iquedx/commit/03d486fa7b559fd3954cb6b181b2be72c10054be",
-          "time": "2026-12-18T18:12:35Z"
-        },
-        {
-          "text": "Update README.md",
-          "action": "提交",
-          "component": "1c8c2bd",
-          "url": "https://github.com/Toad114514/sm64iquedx/commit/1c8c2bd82e3610c4753708cba8d422a0f2205093",
-          "time": "2026-12-18T18:07:39Z"
-        },
-        {
-          "text": "Update README.md",
-          "action": "提交",
-          "component": "717a9e0",
-          "url": "https://github.com/Toad114514/sm64iquedx/commit/717a9e03165926e41228755527bda8ff52a5c6f1",
-          "time": "2026-12-18T18:04:03Z"
-        }
-      ],
-      "windowStart": "2026-12-18T18:04:03Z",
-      "windowEnd": "2026-12-18T19:27:01Z",
-      "actions": {
-        "提交": 3,
-        "新建 Issue": 1
       }
     }
   },
