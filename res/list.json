@@ -1,5 +1,27 @@
 [
   {
+    "id": "retroachievements:play:18547:2026-12-18 23:26:55",
+    "platform": "retroachievements",
+    "type": "游玩记录",
+    "title": "严肃游玩 Zuma's Revenge",
+    "summary": "在 Nintendo DSi 上严肃游玩了 Zuma's Revenge ，0/31 完成",
+    "url": "https://retroachievements.org/game/18547",
+    "image": "https://media.retroachievements.org/Images/067135.png",
+    "timestamp": "2026-12-18T23:26:55Z",
+    "meta": {
+      "kind": "play-session",
+      "gameId": 18547,
+      "gameTitle": "Zuma's Revenge",
+      "consoleName": "Nintendo DSi",
+      "achievementsUnlocked": 0,
+      "achievementsTotal": 31,
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/067138.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2"
+    }
+  },
+  {
     "id": "retroachievements:play:18547:2026-12-18 23:17:33",
     "platform": "retroachievements",
     "type": "游玩记录",
