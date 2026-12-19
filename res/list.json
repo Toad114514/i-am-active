@@ -1,5 +1,72 @@
 [
   {
+    "id": "github:repo:Toad114514/SM64-Reloaded:2026-12-19T05:46:57Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/SM64-Reloaded · 1 次提交",
+    "summary": "12-19 13:46，最近一条「只是口癖错误的更正」",
+    "url": "https://github.com/Toad114514/SM64-Reloaded",
+    "image": null,
+    "timestamp": "2026-12-19T05:46:57Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/SM64-Reloaded",
+      "count": 1,
+      "changes": [
+        {
+          "text": "只是口癖错误的更正",
+          "action": "提交",
+          "component": "b25daf8",
+          "url": "https://github.com/Toad114514/SM64-Reloaded/commit/b25daf8c58a4454153e5e9cd7e9c03c18b95ec93",
+          "time": "2026-12-19T05:46:57Z"
+        }
+      ],
+      "windowStart": "2026-12-19T05:46:57Z",
+      "windowEnd": "2026-12-19T05:46:57Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-19T05:44:58Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 2 次提交",
+    "summary": "12-19 13:44–14:02，最近一条「更新基线」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-19T06:02:13Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 2,
+      "changes": [
+        {
+          "text": "更新基线",
+          "action": "提交",
+          "component": "3766cea",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/3766cea86b896d16af51e2663f1d8f6e10029c84",
+          "time": "2026-12-19T06:02:13Z"
+        },
+        {
+          "text": "Update README.md",
+          "action": "提交",
+          "component": "72c6945",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/72c69450cca0aad27e1acbc39d62d6c75bca6395",
+          "time": "2026-12-19T05:44:58Z"
+        }
+      ],
+      "windowStart": "2026-12-19T05:44:58Z",
+      "windowEnd": "2026-12-19T06:02:13Z",
+      "actions": {
+        "提交": 2
+      }
+    }
+  },
+  {
     "id": "retroachievements:play:18547:2026-12-18 23:26:55",
     "platform": "retroachievements",
     "type": "游玩记录",
