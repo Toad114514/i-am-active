@@ -1,5 +1,27 @@
 [
   {
+    "id": "retroachievements:play:46668:2026-12-20 07:28:37",
+    "platform": "retroachievements",
+    "type": "游玩记录",
+    "title": "严肃游玩 ~Hack~ Wega's Challenge 64",
+    "summary": "在 Nintendo 64 上严肃游玩了 ~Hack~ Wega's Challenge 64 ，3/6 完成",
+    "url": "https://retroachievements.org/game/46668",
+    "image": "https://media.retroachievements.org/Images/168437.png",
+    "timestamp": "2026-12-20T07:28:37Z",
+    "meta": {
+      "kind": "play-session",
+      "gameId": 46668,
+      "gameTitle": "~Hack~ Wega's Challenge 64",
+      "consoleName": "Nintendo 64",
+      "achievementsUnlocked": 3,
+      "achievementsTotal": 6,
+      "user": "Toad114514",
+      "backdrop": "https://media.retroachievements.org/Images/168438.png",
+      "backdropSource": "boxart",
+      "artRule": "boxart>title>ingame@v2"
+    }
+  },
+  {
     "id": "retroachievements:play:46668:2026-12-19 21:56:22",
     "platform": "retroachievements",
     "type": "游玩记录",
