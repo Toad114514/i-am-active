@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-21T18:31:44.705Z",
+    "weblate": "2026-12-22T01:09:57.972Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-21T18:30:43.917Z",
-    "kuaishou": "2026-12-21T18:30:56.256Z",
-    "github": "2026-12-21T18:31:13.302Z",
-    "gitee": "2026-12-21T18:31:39.539Z",
-    "archive": "2026-12-21T18:31:41.194Z",
-    "retroachievements": "2026-12-21T18:31:54.995Z",
-    "hexo": "2026-12-21T18:31:51.579Z",
-    "steam": "2026-12-21T18:31:56.546Z",
-    "bilibili": "2026-12-21T18:30:40.043Z",
-    "codemao": "2026-12-21T18:31:42.989Z"
+    "ottohub": "2026-12-22T01:09:13.174Z",
+    "kuaishou": "2026-12-22T01:09:14.545Z",
+    "github": "2026-12-22T01:09:29.874Z",
+    "gitee": "2026-12-22T01:09:52.015Z",
+    "archive": "2026-12-22T01:09:54.782Z",
+    "retroachievements": "2026-12-22T01:10:07.392Z",
+    "hexo": "2026-12-22T01:10:04.583Z",
+    "steam": "2026-12-22T01:10:08.478Z",
+    "bilibili": "2026-12-22T01:09:12.423Z",
+    "codemao": "2026-12-22T01:09:56.289Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-21T18:31:51.580Z",
-      "since": "2026-12-21T08:16:26.057Z",
+      "checkedAt": "2026-12-22T01:10:04.583Z",
+      "since": "2026-12-21T18:31:54.995Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -30,27 +30,27 @@
       },
       "recentAchievements": {
         "ok": true,
-        "rawCount": 26,
-        "used": 26,
+        "rawCount": 20,
+        "used": 20,
         "error": null
       },
       "recentlyPlayed": {
         "ok": true,
         "rawCount": 30,
-        "used": 8,
+        "used": 7,
         "error": null
       },
       "items": {
-        "achievements": 26,
-        "plays": 8
+        "achievements": 20,
+        "plays": 7
       },
       "gameArt": {
-        "games": 8,
-        "withArt": 34,
+        "games": 7,
+        "withArt": 27,
         "sources": {
           "title": 0,
           "ingame": 0,
-          "boxart": 34
+          "boxart": 27
         },
         "debug": []
       }
@@ -97,8 +97,8 @@
       "actions": 841
     },
     "steam": {
-      "checkedAt": "2026-12-21T18:31:54.996Z",
-      "since": "2026-12-21T08:16:27.352Z",
+      "checkedAt": "2026-12-22T01:10:07.392Z",
+      "since": "2026-12-21T18:31:56.546Z",
       "note": "窗口内没有新动作：这些游戏的 45 个已解锁成就都在上次抓取之前",
       "totalCount": 3,
       "games": [
