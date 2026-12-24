@@ -1,5 +1,35 @@
 [
   {
+    "id": "github:repo:Toad114514/Staxle:2026-12-24T16:47:04Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/Staxle · 1 次提交",
+    "summary": "12-25 00:47，最近一条「h」",
+    "url": "https://github.com/Toad114514/Staxle",
+    "image": null,
+    "timestamp": "2026-12-24T16:47:04Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/Staxle",
+      "count": 1,
+      "changes": [
+        {
+          "text": "h",
+          "action": "提交",
+          "component": "2d5d5c1",
+          "url": "https://github.com/Toad114514/Staxle/commit/2d5d5c1e889aba66d0fae41fbd63904f54fc0b72",
+          "time": "2026-12-24T16:47:04Z"
+        }
+      ],
+      "windowStart": "2026-12-24T16:47:04Z",
+      "windowEnd": "2026-12-24T16:47:04Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/sm64iquedx:2026-12-18T18:04:03Z",
     "platform": "github",
     "type": "仓库活动",
