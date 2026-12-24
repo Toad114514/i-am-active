@@ -1,5 +1,77 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-24T19:29:06Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 7 次提交",
+    "summary": "12-25 03:29–05:19，最近一条「fix hint text 被截断」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-24T21:19:43Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 7,
+      "changes": [
+        {
+          "text": "fix hint text 被截断",
+          "action": "提交",
+          "component": "581ae7e",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/581ae7efe01fe7df0de5570630afafdf1660ad09",
+          "time": "2026-12-24T21:19:43Z"
+        },
+        {
+          "text": "feat: hint text",
+          "action": "提交",
+          "component": "db2a877",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/db2a87789484ead975ca8a4597660116d9b8cfc6",
+          "time": "2026-12-24T20:13:58Z"
+        },
+        {
+          "text": "译文",
+          "action": "提交",
+          "component": "4d63d3c",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/4d63d3c76935130965b1d82a1149477991435c81",
+          "time": "2026-12-24T20:03:09Z"
+        },
+        {
+          "text": "项目要接近尾声啦！",
+          "action": "提交",
+          "component": "329a311",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/329a311b864deadbabb47078557e5da856c82eab",
+          "time": "2026-12-24T20:01:28Z"
+        },
+        {
+          "text": "feat: Android 快捷导入 (FilePicker) +无效rom弹窗",
+          "action": "提交",
+          "component": "775fd1e",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/775fd1e07390e061358b82ce005ab843ad7f76f5",
+          "time": "2026-12-24T19:57:31Z"
+        },
+        {
+          "text": "feat: Rom拖拽导入功能",
+          "action": "提交",
+          "component": "82afb4b",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/82afb4bd5a7e0c5318fe4413a7a3f97fcdd0aadb",
+          "time": "2026-12-24T19:44:57Z"
+        },
+        {
+          "text": "fix Romhack 混用神游贴图bug",
+          "action": "提交",
+          "component": "d92da31",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/d92da31b63002632a62b0c5e0f75d2e8e48960c6",
+          "time": "2026-12-24T19:29:06Z"
+        }
+      ],
+      "windowStart": "2026-12-24T19:29:06Z",
+      "windowEnd": "2026-12-24T21:19:43Z",
+      "actions": {
+        "提交": 7
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/Staxle:2026-12-24T16:47:04Z",
     "platform": "github",
     "type": "仓库活动",
