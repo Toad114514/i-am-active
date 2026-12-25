@@ -1,5 +1,86 @@
 [
   {
+    "id": "github:repo:Toad114514/Toad114514:2026-12-25T04:08:33Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/Toad114514 · 1 次提交",
+    "summary": "12-25 12:08，最近一条「README.md」",
+    "url": "https://github.com/Toad114514/Toad114514",
+    "image": null,
+    "timestamp": "2026-12-25T04:08:33Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/Toad114514",
+      "count": 1,
+      "changes": [
+        {
+          "text": "README.md",
+          "action": "提交",
+          "component": "daf8175",
+          "url": "https://github.com/Toad114514/Toad114514/commit/daf8175d1d26f3fc5dbbbc4dfbee5a073addf79d",
+          "time": "2026-12-25T04:08:33Z"
+        }
+      ],
+      "windowStart": "2026-12-25T04:08:33Z",
+      "windowEnd": "2026-12-25T04:08:33Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-25T05:40:41Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 4 次提交",
+    "summary": "12-25 13:40–14:03，最近一条「workflow 2」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-25T06:03:38Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 4,
+      "changes": [
+        {
+          "text": "workflow 2",
+          "action": "提交",
+          "component": "3ae6e79",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/3ae6e79b24fa9edd30a743ee31e4a52473052c6c",
+          "time": "2026-12-25T06:03:38Z"
+        },
+        {
+          "text": "readme",
+          "action": "提交",
+          "component": "4d248d4",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/4d248d4a46de13791f0618f3a523936a4d6d0abc",
+          "time": "2026-12-25T05:54:51Z"
+        },
+        {
+          "text": "releases workflow",
+          "action": "提交",
+          "component": "3a834c1",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/3a834c1e4a5c2d530f01f87755c2de0fb350aa4f",
+          "time": "2026-12-25T05:49:56Z"
+        },
+        {
+          "text": "feat: whiptail TUI install 交互界面",
+          "action": "提交",
+          "component": "92425fa",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/92425fa55e1ea6d801be4215cf048ce302a4434e",
+          "time": "2026-12-25T05:40:41Z"
+        }
+      ],
+      "windowStart": "2026-12-25T05:40:41Z",
+      "windowEnd": "2026-12-25T06:03:38Z",
+      "actions": {
+        "提交": 4
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/sm64iquedx:2026-12-24T19:29:06Z",
     "platform": "github",
     "type": "仓库活动",
