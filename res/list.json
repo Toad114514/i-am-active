@@ -1,5 +1,42 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-25T14:24:54Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 2 次提交",
+    "summary": "12-25 22:24–22:37，最近一条「release workflow 3」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-25T14:37:45Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 2,
+      "changes": [
+        {
+          "text": "release workflow 3",
+          "action": "提交",
+          "component": "8acbcf1",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/8acbcf13d10819eec05c5ffbe4e825f5fb488b2b",
+          "time": "2026-12-25T14:37:45Z"
+        },
+        {
+          "text": "wf python script table eee change",
+          "action": "提交",
+          "component": "f619255",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/f61925519ef3c5e739fe7c7240b603675ae6fe4e",
+          "time": "2026-12-25T14:24:54Z"
+        }
+      ],
+      "windowStart": "2026-12-25T14:24:54Z",
+      "windowEnd": "2026-12-25T14:37:45Z",
+      "actions": {
+        "提交": 2
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/Toad114514:2026-12-25T04:08:33Z",
     "platform": "github",
     "type": "仓库活动",
