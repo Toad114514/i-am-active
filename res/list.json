@@ -1,5 +1,124 @@
 [
   {
+    "id": "steam:play:420530:1798228969",
+    "platform": "steam",
+    "type": "游玩记录",
+    "title": "严肃游玩 OneShot",
+    "summary": "从 2026/12/26 04:02:49 开始玩，两周内玩了 33 分钟，游玩时长 33 分钟",
+    "url": "https://steamcommunity.com/app/420530",
+    "image": "https://cdn.cloudflare.steamstatic.com/steam/apps/420530/header.jpg",
+    "timestamp": "2026-12-25T20:02:49.000Z",
+    "meta": {
+      "appid": "420530",
+      "gameName": "OneShot",
+      "minutes2weeks": 33,
+      "minutesTotal": 33,
+      "backdrop": "https://cdn.cloudflare.steamstatic.com/steam/apps/420530/header.jpg"
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-25T16:59:54Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 5 次提交",
+    "summary": "12-26 00:59–01:44，最近一条「small change」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-25T17:44:52Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 5,
+      "changes": [
+        {
+          "text": "small change",
+          "action": "提交",
+          "component": "badd9f4",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/badd9f44d36634ed776d9408fc0e2ba6717ebefd",
+          "time": "2026-12-25T17:44:52Z"
+        },
+        {
+          "text": "安卓没有传成功逗我呢。",
+          "action": "提交",
+          "component": "4af9e51",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/4af9e510c7cba721ae7e485d2cbe969988b0537e",
+          "time": "2026-12-25T17:22:11Z"
+        },
+        {
+          "text": "加强preflight & workflow",
+          "action": "提交",
+          "component": "30149e5",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/30149e5886c785eb9db7ac24a9eae6f771c2eae2",
+          "time": "2026-12-25T17:14:37Z"
+        },
+        {
+          "text": "fix: Patch 28-rom_checker.cpp 无法完全命中 bug",
+          "action": "提交",
+          "component": "0d1afad",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/0d1afad272b01cef92c330f79551965bed118a26",
+          "time": "2026-12-25T17:14:18Z"
+        },
+        {
+          "text": "releases workflow 4",
+          "action": "提交",
+          "component": "15ce704",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/15ce7040dd075f5e65948b3379e8a179cfaa4c54",
+          "time": "2026-12-25T16:59:54Z"
+        }
+      ],
+      "windowStart": "2026-12-25T16:59:54Z",
+      "windowEnd": "2026-12-25T17:44:52Z",
+      "actions": {
+        "提交": 5
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/Toad114514:2026-12-25T17:59:23Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/Toad114514 · 3 次提交",
+    "summary": "12-26 01:59–02:02，最近一条「联系我。」",
+    "url": "https://github.com/Toad114514/Toad114514",
+    "image": null,
+    "timestamp": "2026-12-25T18:02:06Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/Toad114514",
+      "count": 3,
+      "changes": [
+        {
+          "text": "联系我。",
+          "action": "提交",
+          "component": "5f5fb61",
+          "url": "https://github.com/Toad114514/Toad114514/commit/5f5fb6175a5b56bd8d4ec192dbda9e212d1983f6",
+          "time": "2026-12-25T18:02:06Z"
+        },
+        {
+          "text": "Update url-social.md",
+          "action": "提交",
+          "component": "8d5c5db",
+          "url": "https://github.com/Toad114514/Toad114514/commit/8d5c5db598d9e53ab37f41b71241d024073e9439",
+          "time": "2026-12-25T18:01:40Z"
+        },
+        {
+          "text": "weird",
+          "action": "提交",
+          "component": "b867111",
+          "url": "https://github.com/Toad114514/Toad114514/commit/b86711168622f70b44e71968300620c738187129",
+          "time": "2026-12-25T17:59:23Z"
+        }
+      ],
+      "windowStart": "2026-12-25T17:59:23Z",
+      "windowEnd": "2026-12-25T18:02:06Z",
+      "actions": {
+        "提交": 3
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/sm64iquedx:2026-12-25T14:24:54Z",
     "platform": "github",
     "type": "仓库活动",

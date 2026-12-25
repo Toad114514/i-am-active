@@ -1,23 +1,23 @@
 {
   "lastRun": {
-    "weblate": "2026-12-25T16:59:26.668Z",
+    "weblate": "2026-12-25T21:52:40.358Z",
     "youtube": "2026-10-26T18:59:14.463Z",
-    "ottohub": "2026-12-25T16:58:41.258Z",
-    "kuaishou": "2026-12-25T16:58:42.501Z",
-    "github": "2026-12-25T16:58:56.831Z",
-    "gitee": "2026-12-25T16:59:22.215Z",
-    "archive": "2026-12-25T16:59:23.858Z",
-    "retroachievements": "2026-12-25T16:59:33.213Z",
-    "hexo": "2026-12-25T16:59:32.704Z",
-    "steam": "2026-12-25T16:59:34.915Z",
-    "bilibili": "2026-12-25T16:58:39.478Z",
-    "codemao": "2026-12-25T16:59:25.163Z"
+    "ottohub": "2026-12-25T21:51:18.185Z",
+    "kuaishou": "2026-12-25T21:51:39.868Z",
+    "github": "2026-12-25T21:51:55.652Z",
+    "gitee": "2026-12-25T21:52:33.633Z",
+    "archive": "2026-12-25T21:52:36.856Z",
+    "retroachievements": "2026-12-25T21:52:45.934Z",
+    "hexo": "2026-12-25T21:52:45.223Z",
+    "steam": "2026-12-25T21:52:47.156Z",
+    "bilibili": "2026-12-25T21:51:17.265Z",
+    "codemao": "2026-12-25T21:52:38.147Z"
   },
   "knownIds": {},
   "diagnostics": {
     "retroachievements": {
-      "checkedAt": "2026-12-25T16:59:32.705Z",
-      "since": "2026-12-25T09:46:50.979Z",
+      "checkedAt": "2026-12-25T21:52:45.224Z",
+      "since": "2026-12-25T16:59:33.213Z",
       "windowMinutes": 4320,
       "keyConfigured": true,
       "keyHint": "oCzx…yt（长度 32）",
@@ -89,19 +89,26 @@
     "github": {
       "lookbackDays": 0,
       "repos": 33,
-      "commits": 831,
+      "commits": 839,
       "events": 2,
       "truncated": 0,
       "skipped": 1,
-      "digests": 218,
-      "actions": 856
+      "digests": 220,
+      "actions": 864
     },
     "steam": {
-      "checkedAt": "2026-12-25T16:59:33.214Z",
-      "since": "2026-12-25T09:46:52.119Z",
-      "note": "窗口内没有新动作：这些游戏的 45 个已解锁成就都在上次抓取之前",
-      "totalCount": 3,
+      "checkedAt": "2026-12-25T21:52:45.935Z",
+      "since": "2026-12-25T16:59:34.915Z",
+      "note": "",
+      "totalCount": 4,
       "games": [
+        {
+          "appid": "420530",
+          "name": "OneShot",
+          "minutes2weeks": 33,
+          "minutesTotal": 33,
+          "lastPlayed": "2026-12-25T20:02:49.000Z"
+        },
         {
           "appid": "365450",
           "name": "Hacknet",
@@ -124,7 +131,7 @@
           "lastPlayed": "2026-12-16T20:04:07.000Z"
         }
       ],
-      "playItems": 0,
+      "playItems": 1,
       "achievementItems": 0,
       "achievements": [
         {
@@ -150,6 +157,15 @@
           "name": null,
           "total": 17,
           "unlocked": 4,
+          "inWindow": 0,
+          "ok": true,
+          "error": null
+        },
+        {
+          "appid": "420530",
+          "name": "OneShot",
+          "total": 11,
+          "unlocked": 0,
           "inWindow": 0,
           "ok": true,
           "error": null
