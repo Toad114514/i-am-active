@@ -1,5 +1,35 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-26T17:27:16Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 1 次提交",
+    "summary": "12-27 01:27，最近一条「releases aadd」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-26T17:27:16Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 1,
+      "changes": [
+        {
+          "text": "releases aadd",
+          "action": "提交",
+          "component": "3be5601",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/3be5601e4e85c14890ce376f4e9980e5c53dc373",
+          "time": "2026-12-26T17:27:16Z"
+        }
+      ],
+      "windowStart": "2026-12-26T17:27:16Z",
+      "windowEnd": "2026-12-26T17:27:16Z",
+      "actions": {
+        "提交": 1
+      }
+    }
+  },
+  {
     "id": "github:repo:Toad114514/sm64iquedx:2026-12-26T09:29:05Z",
     "platform": "github",
     "type": "仓库活动",
