@@ -1,5 +1,149 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-26T09:29:05Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 4 次提交",
+    "summary": "12-26 17:29–17:40，最近一条「扎啤灭建国跑了两回预检这下可惨了」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-26T09:40:09Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 4,
+      "changes": [
+        {
+          "text": "扎啤灭建国跑了两回预检这下可惨了",
+          "action": "提交",
+          "component": "0263b60",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/0263b603ad03323b4cca6ef77bad4b7bfd51a3dc",
+          "time": "2026-12-26T09:40:09Z"
+        },
+        {
+          "text": "group: ${{ github.workflow }}-preflight-${{ github.ref }} make me stronger",
+          "action": "提交",
+          "component": "a082731",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/a082731974a667f6071e5028fdf773203ff64d87",
+          "time": "2026-12-26T09:36:59Z"
+        },
+        {
+          "text": "Merge PR #9 Shangshanruo:main +fix -> main (intergrate/pr-9)",
+          "action": "提交",
+          "component": "69b1254",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/69b12548c1a5b40702404e6912553814006037f6",
+          "time": "2026-12-26T09:29:49Z"
+        },
+        {
+          "text": "fix: 草台班子之 marker.txt 没更新",
+          "action": "提交",
+          "component": "213c12c",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/213c12c85fb7e1764fb746fd3fd88ba1e462eb8e",
+          "time": "2026-12-26T09:29:05Z"
+        }
+      ],
+      "windowStart": "2026-12-26T09:29:05Z",
+      "windowEnd": "2026-12-26T09:40:09Z",
+      "actions": {
+        "提交": 4
+      }
+    }
+  },
+  {
+    "id": "github:repo:Toad114514/sm64iquedx:2026-12-26T13:05:28Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 10 次提交",
+    "summary": "12-26 21:05–22:45，最近一条「GLOB_RECURSE 符号重复修复」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2026-12-26T14:45:56Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 10,
+      "changes": [
+        {
+          "text": "GLOB_RECURSE 符号重复修复",
+          "action": "提交",
+          "component": "ab6996e",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/ab6996e553e08c5af11e8a55c82c761bfb6c6937",
+          "time": "2026-12-26T14:45:56Z"
+        },
+        {
+          "text": "fix(workflow) 新版 mingw 升级补齐 libatomic 依赖",
+          "action": "提交",
+          "component": "e5e05e8",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/e5e05e8e9d611024ee7d92134856636b077131ee",
+          "time": "2026-12-26T14:17:09Z"
+        },
+        {
+          "text": "fix(workflow) 归一化 checkout 写法",
+          "action": "提交",
+          "component": "a5d9f54",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/a5d9f543d521a6cd665838ac5ca211ca443ef5a8",
+          "time": "2026-12-26T14:01:02Z"
+        },
+        {
+          "text": "platform 描述换成中间一点的写法 (??)",
+          "action": "提交",
+          "component": "76eeb0a",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/76eeb0a1ea18080cd21ad3f047c3350e29f3eb3e",
+          "time": "2026-12-26T13:57:13Z"
+        },
+        {
+          "text": "feat: Windows 新增是否卸载配置文件/用户文件",
+          "action": "提交",
+          "component": "738dbd7",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/738dbd708ec9345b0cedc5b45b7be2a66cf50053",
+          "time": "2026-12-26T13:32:49Z"
+        },
+        {
+          "text": "Update sm64coopdx-iquedx.iss",
+          "action": "提交",
+          "component": "dc9b602",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/dc9b602042255f795e738ddf0d620fe7c52ef5cf",
+          "time": "2026-12-26T13:20:35Z"
+        },
+        {
+          "text": "Update sm64coopdx-iquedx.desktop",
+          "action": "提交",
+          "component": "035202b",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/035202bf9c2cf540491f16b93bda91e8bfcab67e",
+          "time": "2026-12-26T13:20:18Z"
+        },
+        {
+          "text": "Update sm64coopdx-iquedx.iss",
+          "action": "提交",
+          "component": "107b280",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/107b28063b14edf8b79b2c7fc6e6f6b4c3909b8d",
+          "time": "2026-12-26T13:18:50Z"
+        },
+        {
+          "text": "releases & build-total.yml",
+          "action": "提交",
+          "component": "c871603",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/c871603b1560b274f8430a541a7a7b19027d6391",
+          "time": "2026-12-26T13:12:51Z"
+        },
+        {
+          "text": "feat: 实验性 ios 构建",
+          "action": "提交",
+          "component": "b36e356",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/b36e356b7a71be34934a0c7baa4a765178669fec",
+          "time": "2026-12-26T13:05:28Z"
+        }
+      ],
+      "windowStart": "2026-12-26T13:05:28Z",
+      "windowEnd": "2026-12-26T14:45:56Z",
+      "actions": {
+        "提交": 10
+      }
+    }
+  },
+  {
     "id": "steam:play:420530:1798228969",
     "platform": "steam",
     "type": "游玩记录",
