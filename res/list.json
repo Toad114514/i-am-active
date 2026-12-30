@@ -1,5 +1,49 @@
 [
   {
+    "id": "github:repo:Toad114514/Toad114514:2026-12-30T20:34:40Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/Toad114514 · 3 次提交",
+    "summary": "12-31 04:34–04:37，最近一条「以防你们不知道我的 OSM 账户所以就....」",
+    "url": "https://github.com/Toad114514/Toad114514",
+    "image": null,
+    "timestamp": "2026-12-30T20:37:46Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/Toad114514",
+      "count": 3,
+      "changes": [
+        {
+          "text": "以防你们不知道我的 OSM 账户所以就....",
+          "action": "提交",
+          "component": "02a5d76",
+          "url": "https://github.com/Toad114514/Toad114514/commit/02a5d7633d71e7d6124dab32b42f9283f0b4bfd6",
+          "time": "2026-12-30T20:37:46Z"
+        },
+        {
+          "text": "remove some",
+          "action": "提交",
+          "component": "3bd3901",
+          "url": "https://github.com/Toad114514/Toad114514/commit/3bd39017ec6d8571ec1216612c49180bd46bc20b",
+          "time": "2026-12-30T20:35:23Z"
+        },
+        {
+          "text": "新增 OpenStreetMap 页面导航url",
+          "action": "提交",
+          "component": "0ef40bb",
+          "url": "https://github.com/Toad114514/Toad114514/commit/0ef40bb0598d1696d4506027ea39b0df4f4df90c",
+          "time": "2026-12-30T20:34:40Z"
+        }
+      ],
+      "windowStart": "2026-12-30T20:34:40Z",
+      "windowEnd": "2026-12-30T20:37:46Z",
+      "actions": {
+        "提交": 3
+      }
+    }
+  },
+  {
     "id": "retroachievements:503188:2026-12-30 15:29:43",
     "platform": "retroachievements",
     "type": "Hardcore",
