@@ -1,5 +1,42 @@
 [
   {
+    "id": "github:repo:Toad114514/sm64iquedx:2027-01-01T09:42:25Z",
+    "platform": "github",
+    "type": "仓库活动",
+    "title": "Toad114514/sm64iquedx · 2 次提交",
+    "summary": "01-01 17:42–17:58，最近一条「fix: 译文补充+跟进」",
+    "url": "https://github.com/Toad114514/sm64iquedx",
+    "image": null,
+    "timestamp": "2027-01-01T09:58:29Z",
+    "meta": {
+      "merge": true,
+      "kind": "repo-digest",
+      "repo": "Toad114514/sm64iquedx",
+      "count": 2,
+      "changes": [
+        {
+          "text": "fix: 译文补充+跟进",
+          "action": "提交",
+          "component": "d89e954",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/d89e9547b2165575dbccc1603c397d483fe5e70b",
+          "time": "2027-01-01T09:58:29Z"
+        },
+        {
+          "text": "feat(ios): iOS 文件选择器快捷导入",
+          "action": "提交",
+          "component": "8761403",
+          "url": "https://github.com/Toad114514/sm64iquedx/commit/8761403bec4b6b85f6d18fca42d9cc832d6c51dd",
+          "time": "2027-01-01T09:42:25Z"
+        }
+      ],
+      "windowStart": "2027-01-01T09:42:25Z",
+      "windowEnd": "2027-01-01T09:58:29Z",
+      "actions": {
+        "提交": 2
+      }
+    }
+  },
+  {
     "id": "retroachievements:play:33035:2026-12-31 07:39:52",
     "platform": "retroachievements",
     "type": "游玩记录",
